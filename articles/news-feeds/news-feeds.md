@@ -40,14 +40,15 @@ O Feed RSS não pode ser ocultado na página inicial de Artigos em Destaque (bug
 
 Há um módulo central que você pode colocar em páginas de Blog de Destaques ou Categoria para fornecer um link de Sindicação. Preencha os campos na aba Módulo. A maioria possui padrões adequados. Se o campo Rótulo for deixado em branco, o rótulo padrão em inglês será *Entradas de Feed*. Na aba *Atribuição de Menu*, selecione **Em todas as páginas**. O módulo aparecerá apenas em páginas de Blog de Destaques e Categoria.
 
-![Entrada de dados de feeds de sindicação](../../../en/images/news-feeds/news-feeds/02-news-syndication-feeds-form.png)
+![Entrada de dados de feeds de sindicação](../../../pt/images/news-feeds/news-feeds/02-news-syndication-feeds-form.png)
 
 Lembre-se de atribuir o módulo a uma *Posição* e marcá-lo como *Publicado*.
 
 Na visualização da página do site, o módulo exibe um link. Não é destinado para clique a menos que você tenha um Leitor de Notícias local configurado. O link precisa ser copiado para uso em um Leitor de Notícias em outro site ou aplicativo de Leitor de Notícias.
 
-![Exibição de feeds de sindicação](../../../en/images/news-feeds/news-feeds/03-news-syndication-feeds-display.png)
+![Exibição de feeds de sindicação](../../../pt/images/news-feeds/news-feeds/03-news-syndication-feeds-display.png)
 
 Note que o link é para os itens naquela página. Portanto, se o seu site tiver várias páginas de blog de categoria, você terá vários feeds RSS diferentes.
+
 *Traduzido por openai.com*
 
