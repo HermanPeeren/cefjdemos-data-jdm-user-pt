@@ -98,4 +98,3 @@ Uma vez que a substituição é criada, você pode ajustar o layout e os estilos
 | Usuários: Novo Usuário | Usuário - Joomla! | Enviado para um novo usuário quando criado no backend. |
 
 *Traduzido por openai.com*
-
